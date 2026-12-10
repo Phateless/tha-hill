@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-10T07:15:18.495284Z",
+  "updated": "2026-12-10T07:28:42.053471Z",
   "data": {
     "latitude": -31.95079,
     "longitude": 141.3976,
-    "generationtime_ms": 0.26679039001464844,
+    "generationtime_ms": 0.5196332931518555,
     "utc_offset_seconds": 37800,
     "timezone": "Australia/Broken_Hill",
     "timezone_abbreviation": "GMT+10:30",

@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-16T23:39:55.443486Z",
+  "updated": "2026-12-16T23:54:39.768171Z",
   "data": {
     "latitude": -31.95079,
     "longitude": 141.3976,
-    "generationtime_ms": 0.6678104400634766,
+    "generationtime_ms": 0.28717517852783203,
     "utc_offset_seconds": 37800,
     "timezone": "Australia/Broken_Hill",
     "timezone_abbreviation": "GMT+10:30",
@@ -19,14 +19,14 @@
       "relative_humidity_2m": "%"
     },
     "current": {
-      "time": "2026-12-17T10:00",
+      "time": "2026-12-17T10:15",
       "interval": 900,
-      "temperature_2m": 31.5,
-      "apparent_temperature": 30.3,
+      "temperature_2m": 31.8,
+      "apparent_temperature": 30.2,
       "weather_code": 3,
-      "wind_speed_10m": 12.2,
-      "wind_direction_10m": 236,
-      "relative_humidity_2m": 30
+      "wind_speed_10m": 14.1,
+      "wind_direction_10m": 231,
+      "relative_humidity_2m": 29
     },
     "daily_units": {
       "time": "iso8601",

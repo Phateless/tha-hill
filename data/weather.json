@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-16T23:54:39.768171Z",
+  "updated": "2026-12-17T21:39:22.113794Z",
   "data": {
     "latitude": -31.95079,
     "longitude": 141.3976,
-    "generationtime_ms": 0.28717517852783203,
+    "generationtime_ms": 0.3368854522705078,
     "utc_offset_seconds": 37800,
     "timezone": "Australia/Broken_Hill",
     "timezone_abbreviation": "GMT+10:30",
@@ -19,14 +19,14 @@
       "relative_humidity_2m": "%"
     },
     "current": {
-      "time": "2026-12-17T10:15",
+      "time": "2026-12-18T08:00",
       "interval": 900,
-      "temperature_2m": 31.8,
-      "apparent_temperature": 30.2,
-      "weather_code": 3,
-      "wind_speed_10m": 14.1,
-      "wind_direction_10m": 231,
-      "relative_humidity_2m": 29
+      "temperature_2m": 20.3,
+      "apparent_temperature": 14.8,
+      "weather_code": 0,
+      "wind_speed_10m": 28.6,
+      "wind_direction_10m": 157,
+      "relative_humidity_2m": 35
     },
     "daily_units": {
       "time": "iso8601",
@@ -37,49 +37,49 @@
     },
     "daily": {
       "time": [
-        "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "temperature_2m_max": [
-        36.4,
+        31.4,
         31.7,
-        32.2,
-        34.9,
-        35.3,
-        36.8,
-        31.8
+        35.4,
+        35.9,
+        37.2,
+        32.4,
+        23.9
       ],
       "temperature_2m_min": [
-        27.6,
-        20.5,
-        18.2,
-        21.7,
-        23.6,
-        21.7,
-        15.1
+        19.8,
+        17.6,
+        20.9,
+        24.4,
+        23.1,
+        12.3,
+        11.7
       ],
       "weather_code": [
-        3,
-        1,
         2,
-        51,
         0,
+        1,
+        1,
         53,
-        53
+        53,
+        1
       ],
       "precipitation_sum": [
         0.0,
         0.0,
         0.0,
-        0.3,
         0.0,
-        0.8,
-        4.0
+        0.9,
+        2.1,
+        0.0
       ]
     }
   }
